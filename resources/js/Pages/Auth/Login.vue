@@ -156,7 +156,7 @@ const submit = () => {
                                     type="email"
                                     required
                                     autofocus
-                                    placeholder="nama@naikomzet.com"
+                                    placeholder="nama@myomzet.com"
                                     class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50/70 text-[15px] text-[#172033] placeholder:text-slate-400 focus:bg-white focus:border-[#10B981] focus:ring-2 focus:ring-[#10B981]/20 transition-all"
                                 />
                             </div>

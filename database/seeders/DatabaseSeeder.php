@@ -16,7 +16,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $admin = User::updateOrCreate(
-            ['email' => 'admin@naikomzet.com'],
+            ['email' => 'admin@myomzet.com'],
             [
                 'name' => 'Firman (Pemilik Toko)',
                 'password' => Hash::make('password'),
@@ -25,7 +25,7 @@ class DatabaseSeeder extends Seeder
         );
 
         $kasir = User::updateOrCreate(
-            ['email' => 'kasir@naikomzet.com'],
+            ['email' => 'kasir@myomzet.com'],
             [
                 'name' => 'Sari (Petugas Kasir)',
                 'password' => Hash::make('password'),
