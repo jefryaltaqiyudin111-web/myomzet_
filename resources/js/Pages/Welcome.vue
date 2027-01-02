@@ -14,7 +14,6 @@ import {
     Sparkles,
     CheckCircle2,
     RotateCcw,
-    Users,
     Menu,
     X,
     ChevronDown,
@@ -190,14 +189,6 @@ const faqs = [
         question: 'Apakah tersedia laporan penjualan?',
         answer: 'Ya. My Omzet menyediakan grafik tren omzet (7 hari, 12 minggu, bulanan, tahunan), perhitungan estimasi laba kotor berbasis HPP, serta fitur ekspor laporan ke PDF dan Excel.',
     },
-];
-
-const teamMembers = [
-    { name: 'Faurel Ridho Permana', npm: '24312107', initials: 'FR' },
-    { name: 'Jefry Altaqqiyuddin', npm: '24312109', initials: 'JA' },
-    { name: 'Alfin Triwahyudi', npm: '24312135', initials: 'AT' },
-    { name: 'M. Rizky Arya Seto', npm: '24312187', initials: 'MR' },
-    { name: 'Ferdi Kurniawan', npm: '24312108', initials: 'FK' },
 ];
 
 const previewBars = [
@@ -896,36 +887,6 @@ onUnmounted(() => {
                         <li class="flex items-center gap-2.5"><CheckCircle2 class="w-4 h-4 text-[#059669] shrink-0" /> Buka/tutup shift kasir, catat pengeluaran kas, &amp; cetak ulang struk</li>
                         <li class="flex items-center gap-2.5"><CheckCircle2 class="w-4 h-4 text-[#059669] shrink-0" /> Terproteksi: tidak bisa mengubah harga atau menghapus data inti</li>
                     </ul>
-                </div>
-            </div>
-
-            <!-- Tim Perancang & Pengembang -->
-            <div class="mt-16 reveal">
-                <div class="text-center max-w-xl mx-auto mb-8">
-                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#059669]">
-                        <Users class="w-4 h-4" />
-                        <span>Tim Perancang &amp; Pengembang</span>
-                    </span>
-                    <h3 class="text-2xl font-extrabold text-[#0F172A] mt-1">Kelas IF 23 Dx</h3>
-                    <p class="text-sm text-slate-500 mt-1">
-                        Dirancang dan dikembangkan untuk digitalisasi operasional UMKM Toko Firman.
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-                    <div
-                        v-for="member in teamMembers"
-                        :key="member.npm"
-                        class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm hover:shadow-md hover:border-emerald-300 transition flex items-center lg:flex-col lg:text-center gap-3.5"
-                    >
-                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#059669] to-[#10B981] text-white font-extrabold text-sm flex items-center justify-center shrink-0 shadow-sm">
-                            {{ member.initials }}
-                        </div>
-                        <div class="min-w-0">
-                            <div class="font-bold text-sm text-[#0F172A] leading-snug">{{ member.name }}</div>
-                            <div class="text-xs font-mono text-[#059669] mt-1">NPM {{ member.npm }}</div>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>

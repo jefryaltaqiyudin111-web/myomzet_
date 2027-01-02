@@ -14,6 +14,7 @@ import {
     Bell,
     TrendingUp,
     ShieldCheck,
+    User,
 } from 'lucide-vue-next';
 
 const showPassword = ref(false);
@@ -23,6 +24,12 @@ const form = useForm({
     password: '',
     remember: false,
 });
+
+const fillDemoAccount = (email, password) => {
+    form.email = email;
+    form.password = password;
+    form.clearErrors();
+};
 
 const submit = () => {
     form.post(route('login'), {
@@ -130,7 +137,7 @@ const submit = () => {
             <!-- Right Login Form (Clean White) -->
             <div class="lg:col-span-7 bg-white p-6 sm:p-10 lg:p-12 flex flex-col justify-center">
                 <div class="max-w-md w-full mx-auto">
-                    <div class="mb-8">
+                    <div class="mb-6">
                         <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#F1F8F6] text-[#047857] mb-3">
                             Portal Masuk Sistem
                         </span>
@@ -140,6 +147,42 @@ const submit = () => {
                         <p class="text-[15px] text-[#64748B] mt-1.5 leading-relaxed">
                             Silakan masukkan email dan kata sandi Anda untuk mulai mengelola kasir dan operasional toko.
                         </p>
+                    </div>
+
+                    <!-- Demo Account Info -->
+                    <div class="mb-6 rounded-2xl border border-emerald-200 bg-[#F1F8F6] p-4">
+                        <div class="flex items-center justify-between gap-2 mb-2.5">
+                            <span class="text-xs font-bold uppercase tracking-wider text-[#047857]">
+                                Akun Demo (Klik untuk isi otomatis)
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <button
+                                type="button"
+                                @click="fillDemoAccount('admin@myomzet.com', 'password')"
+                                class="text-left rounded-xl bg-white border border-emerald-200/80 hover:border-[#059669] hover:shadow-sm px-3.5 py-2.5 transition-all group"
+                            >
+                                <div class="flex items-center gap-1.5 text-xs font-bold text-[#047857] mb-1">
+                                    <ShieldCheck class="w-3.5 h-3.5 shrink-0" />
+                                    <span>Admin</span>
+                                </div>
+                                <div class="text-xs font-mono text-[#172033] truncate">admin@myomzet.com</div>
+                                <div class="text-[11px] font-mono text-[#64748B]">Sandi: <span class="text-[#172033] font-semibold">password</span></div>
+                            </button>
+
+                            <button
+                                type="button"
+                                @click="fillDemoAccount('kasir@myomzet.com', 'password')"
+                                class="text-left rounded-xl bg-white border border-emerald-200/80 hover:border-[#059669] hover:shadow-sm px-3.5 py-2.5 transition-all group"
+                            >
+                                <div class="flex items-center gap-1.5 text-xs font-bold text-[#0F172A] mb-1">
+                                    <User class="w-3.5 h-3.5 text-[#059669] shrink-0" />
+                                    <span>Kasir</span>
+                                </div>
+                                <div class="text-xs font-mono text-[#172033] truncate">kasir@myomzet.com</div>
+                                <div class="text-[11px] font-mono text-[#64748B]">Sandi: <span class="text-[#172033] font-semibold">password</span></div>
+                            </button>
+                        </div>
                     </div>
 
                     <form @submit.prevent="submit" class="space-y-5">
