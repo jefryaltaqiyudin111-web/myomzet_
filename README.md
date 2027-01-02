@@ -4,7 +4,7 @@
 
 ---
 
-## 👥 Tim Pengembang (Kelas IF 23 Dx)
+## 👥 Tim Pengembang 
 * **Faurel Ridho Permana** — NPM: 24312107
 * **Jefry Altaqqiyuddin** — NPM: 24312109
 * **Alfin Triwahyudi** — NPM: 24312135
